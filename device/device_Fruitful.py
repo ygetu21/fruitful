@@ -1,5 +1,5 @@
 # name=Fruitful
-# url=https://github.com/ygetu22/fruitful
+# url=https://github.com/ygetu21/fruitful
 # supportedDevices=Fruitful Request
 """Fruitful device script — runs INSIDE FL Studio's MIDI scripting sandbox.
 

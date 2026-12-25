@@ -15,7 +15,7 @@ Fruitful uses your client's model access; no AI API key is needed by Fruitful it
 Download the source, then install:
 
 ```bash
-git clone https://github.com/ygetu22/fruitful.git
+git clone https://github.com/ygetu21/fruitful.git
 cd fruitful
 uv venv --python 3.12
 uv pip install --python .venv/bin/python .
