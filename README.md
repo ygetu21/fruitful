@@ -65,4 +65,10 @@ Save a copy before editing: failed operations can leave some changes applied.
 [Piano Roll, sound search, and other optional setup](docs/OPTIONAL_FEATURES.md) ·
 [Troubleshooting](docs/TROUBLESHOOTING.md) · [Development and release status](docs/BETA_SCOPE.md)
 
+## What's next
+
+- Test everything in FL Studio from start to finish
+- Finish the Piano Roll tools, which are still experimental
+- Record a short demo
+
 [MIT license](LICENSE)
